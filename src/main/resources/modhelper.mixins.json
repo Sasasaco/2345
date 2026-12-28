@@ -5,7 +5,8 @@
   "client": [
     "ChatAccessor",
     "NoArrowFocus",
-    "ContainerAccessor"
+    "ContainerAccessor",
+    "HideHints"
   ],
   "injectors": {
     "defaultRequire": 1
