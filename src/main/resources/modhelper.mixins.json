@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.sasako.modhelper.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ChatAccessor",
+    "NoArrowFocus",
+    "ContainerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

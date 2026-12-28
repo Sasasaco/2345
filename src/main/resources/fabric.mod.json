@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "modhelper",
+  "version": "2.4.0",
+  "name": "ModHelper",
+  "description": "Быстрые команды и звук при упоминании",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.sasako.modhelper.ModHelper"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "modhelper.mixins.json"
+  ]
+}
